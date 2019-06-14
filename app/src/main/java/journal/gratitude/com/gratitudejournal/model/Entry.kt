@@ -6,6 +6,7 @@ import org.threeten.bp.LocalDate
 
 @Entity(tableName = "entries")
 data class Entry(
-    @PrimaryKey val entryDate: LocalDate,
+    @PrimaryKey
+    val entryDate: LocalDate,
     val entryContent: String
 )
