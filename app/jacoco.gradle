@@ -35,10 +35,6 @@ def fileFilter = ['**/R.class',
                   '**/*Activity*.*',
                   '**/calendar/*.*',]
 
-tasks.withType(Test) {
-    jacoco.includeNoLocationClasses = true
-}
-
 task testCoverage(type: JacocoReport, dependsOn: ['testDebugUnitTest', 'createDebugCoverageReport']) {
     group = "Reporting"
     description = "Create jacoco coverage reports for the Debug build"
