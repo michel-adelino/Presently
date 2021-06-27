@@ -14,7 +14,7 @@ import journal.gratitude.com.gratitudejournal.room.EntryDatabase
 import javax.inject.Singleton
 
 
-@Module(includes = [ApplicationModuleBinds::class])
+@Module
 @InstallIn(SingletonComponent::class)
 object ApplicationModule {
 
@@ -30,13 +30,4 @@ object ApplicationModule {
         return EntryDatabase.getDatabase(context)
     }
 
-}
-
-@Module
-@InstallIn(SingletonComponent::class)
-abstract class ApplicationModuleBinds {
-
-    @Singleton
-    @Binds
-    abstract fun bindRepository(repo: EntryRepositoryImpl): EntryRepository
 }
