@@ -40,19 +40,19 @@ android {
     buildFeatures {
         viewBinding = true
     }
+
     packagingOptions {
-        exclude 'META-INF/AL2.0'
-        exclude 'META-INF/LGPL2.1'
+        exclude ("META-INF/AL2.0")
+        exclude ("META-INF/LGPL2.1")
     }
 }
 
 dependencies {
-    implementation(project(':ui'))
-    implementation(project(':mavericks_utils'))
-    implementation(project(':strings'))
-    implementation(project(':logging'))
+    implementation(project(":ui"))
+    implementation(project(":mavericks_utils"))
+    implementation(project(":strings"))
+    implementation(project(":logging"))
 
-//    implementation fileTree(dir: "libs", include: ["*.jar"])
     implementation(Libraries.kotlin_stdlib)
     implementation(Libraries.androidx_core_ktx)
     implementation(Libraries.androidx_compat)
@@ -61,11 +61,9 @@ dependencies {
     implementation(Libraries.androidx_viewmodel_ktx)
     implementation(Libraries.androidx_lifecycle_runtime_ktx)
     implementation(Libraries.androidx_recycler_view)
-//    implementation 'com.google.android.material:material:1.3.0'
 
     implementation(Libraries.mavericks)
     implementation(Libraries.mavericks_mocking)
-//    annotationProcessor 'com.airbnb.android:epoxy-processor:4.0.0-beta6'
 
     //dependency injection
     implementation(Libraries.dagger)
@@ -85,7 +83,7 @@ dependencies {
     testImplementation(TestLibraries.mavericks_testing)
     testImplementation(TestLibraries.truth)
 
-    debugImplementation(project(':testing')) //needed for the hilt test activity
+    debugImplementation(project(":testing")) //needed for the hilt test activity
     androidTestImplementation(TestLibraries.androidx_test_junit)
     androidTestImplementation(TestLibraries.androidx_test_core_ktx)
     androidTestImplementation(TestLibraries.androidx_test_espresso_core)
