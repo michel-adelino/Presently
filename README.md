@@ -1,6 +1,4 @@
 # Presently: A Gratitude Journal
-[![CircleCI](https://circleci.com/gh/alisonthemonster/Presently/tree/develop.svg?style=svg)](https://circleci.com/gh/alisonthemonster/Presently/tree/develop)
-
 A journal to write what you're thankful for. Contributions welcome!
 
 [Google Play Posting](https://play.google.com/store/apps/details?id=journal.gratitude.com.gratitudejournal&hl=en)
